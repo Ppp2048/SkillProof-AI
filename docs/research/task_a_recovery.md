@@ -1,0 +1,7 @@
+# Task A benchmark — incomplete
+
+Existing frozen Qwen 3.8 27B result: 84/120 exact passes (70%). Previous interrupted Gemma runs: 31B 51/120 received, 0/51 raw JSON or full passes; 26B 31/120, 0/31 raw passes. Diagnostic removal of a single enclosing Markdown fence produced 9/51 and 3/31 exact passes, respectively; these are partial, selected samples and are not raw-contract scores or directly comparable to the full Qwen result. Original outputs remain unchanged.
+
+Previous 429 attempts and successful responses are persisted. The 23 and 49 cases without a persisted response cannot be individually reconciled: the original runner lacked a request-start journal, used store=False, and no provider request ID was saved. It is not possible to prove whether any was in flight at interruption.
+
+Four full frozen schemas were rejected by the provider with HTTP 400. A minimal strict JSON object schema was accepted by Gemma 31B: 3/4 pilot outputs passed the frozen JSON parser; the fourth had duplicate keys. The full run was not launched. GLM 5.3 Flash passed one strict-object pilot case, then the next timed out after 180 seconds; a third request had been started but was interrupted and has ambiguous state. It was not retried. Raw receipts and scores are under schema_recovery_20261216/, schema_recovery_json_object_20261216/, and schema_recovery_object_glm-5.3-flash_20261216/. This does not establish a completed new 120-case model result.
