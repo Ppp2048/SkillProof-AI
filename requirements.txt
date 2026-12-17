@@ -1,0 +1,4 @@
+# The data pipeline, Ollama client, evaluation and tests use only Python's stdlib.
+# Install with: python -m pip install -r requirements.txt
+-e .
+# Optional ML libraries are listed in requirements-ml.txt.

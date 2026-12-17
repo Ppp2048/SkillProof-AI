@@ -1,0 +1,52 @@
+[data]
+source = "data/candidates.jsonl"
+generated_dir = "data/generated"
+
+[embeddings]
+# Set an existing, complete Sentence Transformer directory. No download fallback.
+model_path = ""
+device = "cpu"
+batch_size = 16
+top_k = 5
+
+[ollama]
+base_url = "http://127.0.0.1:11434"
+model = "gemma3:4b"
+timeout_seconds = 180
+num_ctx = 4096
+num_predict = 512
+
+[ranking]
+random_state = 42
+n_jobs = 2
+n_estimators = 100
+
+[annotation]
+prompt_version = "dual-review-v1"
+rubric_path = "docs/annotation_guidelines.md"
+manifest_path = "data/annotation/phase2_sampling_manifest.json"
+selection_path = "data/annotation/phase3a/calibration_selection.json"
+max_attempts = 2
+retry_delay_seconds = 1
+
+[annotation.agent_a]
+reviewer_id = "agent_a"
+persona_path = "prompts/phase3a/agent_a.md"
+model = "gemma3:4b"
+temperature = 0.0
+seed = 42
+timeout_seconds = 240
+num_ctx = 8192
+num_predict = 1024
+keep_alive = "10m"
+
+[annotation.agent_b]
+reviewer_id = "agent_b"
+persona_path = "prompts/phase3a/agent_b.md"
+model = "gemma3:4b"
+temperature = 0.0
+seed = 42
+timeout_seconds = 240
+num_ctx = 8192
+num_predict = 1024
+keep_alive = "10m"
