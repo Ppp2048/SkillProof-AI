@@ -1,0 +1,13 @@
+# Public curation release report
+
+The curation adds eight aggregate research and methodology documents, 18 conceptual presentation and license assets, a publication audit, a SHA-256 allowlist manifest and this report; it also updates the README. That is 29 new files and one updated file. The local-only source inventory contained 39,149 paths; see `PUBLICATION_AUDIT.md` for disjoint triage counts and limitations.
+
+The Task A report retains 84/120 historical hosted validation passes against the fictional mechanical oracle. The Task B report preserves the separate 57-case single-reviewer evaluation and its missing human abstention class. Negative or incomplete Gemma/GLM runs, the Invent provenance incident and unresolved matching-base adapter comparison are documented. No case-level human review data, raw provider exports, training examples or model weights are published. The historical report links to local artifacts are not all available in this curated repository.
+
+The four final MP4s are distinct and were checked with ffprobe; both aspect ratios of the 25-second methodology and 30-second introduction are included. The 30-second video's model depiction is conceptual and the 25-second video's status is historical. OFL font and MIT/Apache third-party notices are retained; no project license is added. The largest curated file is 3,251,538 bytes and the selected research/media payload totals about 9.3 MB. No identical files were found among the selected media by SHA-256.
+
+Verification: 142 repository tests passed, 26 manifest entries matched committed Git blob hashes, and pattern-based secret and excluded-file checks found no matching credentials, raw export, nested repository, dependency directory or weights. These are bounded scans, not proof of privacy or license compliance for every possible interpretation. `git diff --check` found trailing spaces only in the two original OFL notice texts; these third-party license notices were preserved unchanged. No source code changed in this curation.
+
+Curation commits: `ead07cb` evaluation and dataset evidence; `ac25c22` conceptual presentation assets; `e4ccac8` audit, manifest and README navigation. This report is in a subsequent commit. Branch `main` targets `https://github.com/Ppp2048/SkillProof-AI`; remote verification is performed after the push and reported in the accompanying response.
+
+Remaining blockers: independently verified adapter base identity, adapter serving and redistribution terms; unresolved provenance of the quarantined Invent content; and independent validation beyond the small, single-reviewer Task B reference. The public offline demo remains fixture-based and cannot evaluate arbitrary resumes.
