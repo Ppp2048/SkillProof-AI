@@ -136,3 +136,7 @@ The public demo examples are fictional and processed locally. Do not upload real
 ## Contributors and credits
 
 SkillProof AI is developed by the project contributors. Model training and hosted inference experiments used Adaption and Qwen models; provider metrics and model licenses must be verified for downstream release.
+
+## Research and presentation
+
+Read the [curated research index](docs/research/README.md) for dataset methodology, historical hosted evaluations, negative results and the unresolved provenance quarantine. The [presentation assets](docs/media/README.md) are conceptual fictional illustrations; they are not a recording of successful inference. See the [publication audit](PUBLICATION_AUDIT.md) and [release manifest](PUBLIC_RELEASE_MANIFEST.md) for scope and exclusions.
